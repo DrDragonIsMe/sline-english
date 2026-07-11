@@ -1,0 +1,8 @@
+flask>=3.0.0
+jieba>=0.42.1
+openai>=1.30.0
+pillow>=10.0.0
+pytesseract>=0.3.10
+requests>=2.31.0
+trafilatura>=1.8.0
+waitress>=3.0.0
